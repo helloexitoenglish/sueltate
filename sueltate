@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suéltate en Inglés</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background: #f7f7f4;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    .hero {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 44px 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      margin-top: 24px;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      line-height: 1.05;
+      margin: 0 0 16px;
+      color: #111827;
+    }
+    h2 {
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      line-height: 1.2;
+      margin: 0 0 20px;
+      color: #111827;
+    }
+    h3 {
+      font-size: 1.25rem;
+      margin-top: 0;
+      color: #111827;
+    }
+    p { font-size: 1.05rem; margin: 0 0 16px; }
+    .subheadline {
+      font-size: 1.35rem;
+      line-height: 1.35;
+      color: #374151;
+      margin-bottom: 24px;
+    }
+    .highlight {
+      font-weight: 700;
+      color: #111827;
+    }
+    .section {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 34px 26px;
+      margin: 24px 0;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+    }
+    ul {
+      padding-left: 22px;
+      margin-top: 8px;
+    }
+    li {
+      margin: 10px 0;
+      font-size: 1.05rem;
+    }
+    .benefits li::marker { content: "✅ "; }
+    .not-for li::marker { content: "❌ "; }
+    .steps {
+      display: grid;
+      gap: 16px;
+    }
+    .step {
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 18px;
+      background: #fbfbfa;
+    }
+    .testimonial {
+      border-left: 4px solid #111827;
+      padding-left: 18px;
+      margin: 22px 0;
+    }
+    .testimonial p { margin-bottom: 8px; }
+    .name {
+      font-weight: 700;
+      color: #4b5563;
+    }
+    .price-box {
+      background: #111827;
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 30px 24px;
+      margin: 24px 0;
+    }
+    .price-box h2, .price-box h3 { color: #ffffff; }
+    .price {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .cta {
+      display: inline-block;
+      background: #f59e0b;
+      color: #111827;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 16px 24px;
+      border-radius: 999px;
+      margin-top: 14px;
+      font-size: 1.05rem;
+    }
+    .cta:hover { opacity: 0.9; }
+    .faq-item {
+      border-top: 1px solid #e5e7eb;
+      padding: 18px 0;
+    }
+    .faq-item:first-child { border-top: 0; }
+    .small {
+      font-size: 0.95rem;
+      color: #6b7280;
+    }
+    .center { text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>Suéltate en Inglés</h1>
+      <p class="subheadline"><span class="highlight">Sabes inglés…</span> pero cuando tienes que hablarlo, te quedas en blanco. Eso cambia aquí.</p>
+      <p>Tu problema no es que te falta más vocabulario.</p>
+      <p><strong>Es que no has hablado inglés lo suficiente para hablarlo con seguridad.</strong></p>
+      <p>Y hablar con más seguridad no solo mejora tu inglés: mejora cómo te perciben en entrevistas y en el trabajo aquí en UK.</p>
+      <a href="#formulario" class="cta">Reservar mi plaza</a>
+    </section>
+
+    <section class="section">
+      <h2>En este programa virtual de 8 semanas:</h2>
+      <ul class="benefits">
+        <li>Dejarás de bloquearte al hablar inglés y empezarás a responder con más seguridad.</li>
+        <li>Desarrollarás el hábito de hablar inglés todos los días.</li>
+        <li>Escucharás cómo realmente hablamos los británicos — no solo el inglés de los libros.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>¿Cómo funciona Suéltate?</h2>
+      <div class="steps">
+        <div class="step">
+          <h3>1. Recibes un audio diario</h3>
+          <p>De lunes a viernes, envío un audio a la comunidad de WhatsApp con preguntas sobre un tema conversacional.</p>
+        </div>
+        <div class="step">
+          <h3>2. Respondes hablando inglés</h3>
+          <p>Cada día respondes con un audio para practicar situaciones reales y acostumbrarte a expresarte en inglés.</p>
+        </div>
+        <div class="step">
+          <h3>3. Escuchas a otros estudiantes</h3>
+          <p>También podrás escuchar las respuestas de otros miembros de tu grupo para entrenar el oído y aprender de más ejemplos.</p>
+        </div>
+        <div class="step">
+          <h3>4. Recibes feedback y modelo nativo</h3>
+          <p>Daré feedback diario al grupo, corrigiendo errores comunes. Además, enviaré mi respuesta modelo para que escuches cómo lo contestaría un nativo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Lo que dicen mis estudiantes</h2>
+      <div class="testimonial">
+        <p>“Me ayudó mucho en mi entrevista de trabajo y felizmente conseguí ese puesto. Muy buen contenido adaptado a personas que hablan español. Se enfoca en mejorar errores que solemos cometer en la pronunciación para mejorar fluidez y claridad al hablar. Siento que he mejorado en los dos meses en mi entonación y dicción.”</p>
+        <p class="name">Diego, Perú</p>
+      </div>
+      <div class="testimonial">
+        <p>“Me ha encantado. Tengo más confianza para escuchar y hablar y me he sentido más confiada con mi pronunciación desde que comencé el programa, gracias a los audios que recibo diariamente.”</p>
+        <p class="name">Lina, Colombia</p>
+      </div>
+      <div class="testimonial">
+        <p>“He mejorado al hablar y lo hago con más confianza. Los audios nos ayudan a esforzarnos no solo en la pronunciación sino también a entender el contenido enviado y nos reta.”</p>
+        <p class="name">Luisa, República Dominicana</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Esto no es para ti si:</h2>
+      <ul class="not-for">
+        <li>Buscas clases de gramática.</li>
+        <li>No quieres hablar todos los días.</li>
+        <li>No estás dispuesto a equivocarte.</li>
+      </ul>
+    </section>
+
+    <section class="price-box" id="formulario">
+      <h2>Precio de lanzamiento</h2>
+      <p>Durante 8 semanas tendrás práctica diaria, feedback constante y un sistema diseñado para ayudarte a hablar con más seguridad.</p>
+      <p class="price">£99 si pagas en un solo pago</p>
+      <p class="price">£129 si pagas en dos plazos mensuales</p>
+      <p>La próxima cohorte comienza el <strong>lunes 18 de mayo</strong>.</p>
+      <p><strong>Plazas limitadas para esta cohorte.</strong></p>
+      <a href="https://forms.gle/REEMPLAZA-ESTE-LINK" class="cta">Reservar mi plaza</a>
+      <p class="small">El pago se hace por Stripe después de rellenar el formulario.</p>
+    </section>
+
+    <section class="section">
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq-item">
+        <h3>¿Cómo voy a recibir las tareas diarias?</h3>
+        <p>Todo el trabajo del programa se hace en mi comunidad de WhatsApp.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cuánto dura el programa?</h3>
+        <p>El programa dura 8 semanas.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Podré comunicarme con otros estudiantes?</h3>
+        <p>Estarás en un grupo reducido de máximo 6 personas, y puedes comunicarte con ellos en el chat de WhatsApp.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cómo serán los temas del programa?</h3>
+        <p>Cada semana tendrá un tema diferente. Todos los temas son conversacionales, para ayudarte a crecer en confianza hablando de temas cotidianos.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Todo es en inglés?</h3>
+        <p>Sí. Solo voy a hablar en español si necesito explicar una traducción, pero aparte de eso te vas a sumergir en inglés.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>¿Quién soy?</h2>
+      <p>Soy Shandon, profesor nativo de inglés británico que ayuda a hispanohablantes a hablar inglés con más seguridad.</p>
+      <p>He trabajado con decenas de hispanohablantes que se sentían bloqueados al hablar inglés y ahora lo hablan con más seguridad.</p>
+      <p>Llevo 15 años aprendiendo español y lo hablo con fluidez, así que entiendo muy bien los errores que cometes y cómo ayudarte a mejorar.</p>
+      <p>Trabajo con personas que viven aquí y necesitan inglés real para entrevistas, trabajo y vida diaria en UK.</p>
+      <a href="https://forms.gle/REEMPLAZA-ESTE-LINK" class="cta">Reservar mi plaza</a>
+    </section>
+  </main>
+</body>
+</html>
